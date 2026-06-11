@@ -1,0 +1,9 @@
+# Environment files
+.env
+
+# Python virtual environment
+.venv/
+__pycache__/
+
+# Test files
+test.html
